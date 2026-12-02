@@ -64,9 +64,9 @@ I'm a backend-leaning full-stack engineer working as **SDE-I at [Shomvob Technol
 <p align="center">
   <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Zayed-Fahim&theme=radical" alt="Profile details" />
 </p>
-<p align="center">
+<!-- <p align="center">
   <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=Zayed-Fahim&bg_color=0D1117&color=00F0FF&line=FF1CF7&point=00F0FF&area=true&area_color=FF1CF7&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
-</p>
+</p> -->
 
 ## 📫 Let's Connect
 

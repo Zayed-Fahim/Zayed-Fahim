@@ -28,19 +28,23 @@ I'm a backend-leaning full-stack engineer working as **SDE-I at [Shomvob Technol
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,c" height="40" alt="TypeScript, JavaScript, Python, C" />
+<img src="https://skillicons.dev/icons?i=ts,js,py" height="40" alt="TypeScript, JavaScript, Python" />
 
 **Backend & Data**
 
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mysql,mongodb,redis" height="40" alt="Node.js, NestJS, Express, PostgreSQL, MySQL, MongoDB, Redis" />
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,postgres,mysql,mongodb,redis,prisma" height="40" alt="Node.js, NestJS, Express, GraphQL, PostgreSQL, MySQL, MongoDB, Redis, Prisma" />
+
+<sub>Also: SQL · TypeORM · Mongoose · BullMQ · NATS · Socket.IO · REST / OpenAPI · microservices</sub>
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,sass,materialui,bootstrap,vite" height="40" alt="React, Next.js, Tailwind CSS, Sass, Material UI, Bootstrap, Vite" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind" height="40" alt="React, Next.js, Tailwind CSS" />
 
 **Cloud, Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=aws,docker,firebase,supabase,git,github,postman" height="40" alt="AWS, Docker, Firebase, Supabase, Git, GitHub, Postman" />
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,sentry,jest,supabase,git,github" height="40" alt="AWS, Docker, GitHub Actions, Sentry, Jest, Supabase, Git, GitHub" />
+
+<sub>Also: AWS EC2 · S3 · KMS · Stripe</sub>
 
 <br clear="both" />
 
